@@ -1,4 +1,4 @@
-# webrtc-noise-gain
+# succotash
 
 Tiny Python wrapper around [webrtc-audio-processing](https://gitlab.freedesktop.org/pulseaudio/webrtc-audio-processing/) for noise suppression and auto gain only.
 
@@ -6,7 +6,7 @@ Tiny Python wrapper around [webrtc-audio-processing](https://gitlab.freedesktop.
 ## Install
 
 ``` sh
-pip install webrtc-noise-gain
+pip install succotash
 ```
 
 
@@ -44,8 +44,8 @@ if result.is_speech:
 sudo apt-get install python3 python3-dev python3-pip python3-venv build-essential
 
 # Clone repo
-git clone http://github.com/rhasspy/webrtc-noise-gain.git
-cd webrtc-noise-gain
+git clone http://github.com/rhasspy/succotash.git
+cd succotash
 
 # Create virtual environment
 python3 -m venv .venv
