@@ -1,4 +1,4 @@
-# succotash
+# fullerene
 
 Tiny Python wrapper around [webrtc-audio-processing](https://gitlab.freedesktop.org/pulseaudio/webrtc-audio-processing/) for noise suppression and auto gain only.
 
